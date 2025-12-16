@@ -1,0 +1,43 @@
+img{
+    width: 200px;
+    height: 200px;
+}
+.image7,.image6,.image5{
+    display: none;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+@media screen and (max-width: 500px){
+    .image2,.image3,.image4,.image5,.image6,.image7{
+        display: none;
+    }
+    .image1{
+        height: 50vh;
+        width: 50vh;
+    }
+    .orange{
+        margin: 0px;
+        padding: 0px;
+    }
+}
+@media screen and (min-width: 500px) and (max-width: 800px){
+    .main{
+    display: flex;
+    justify-content: space-between;
+    }
+    .image6,.imag7,.image4,.image5{
+        display: none;
+    }
+    
+}
+@media screen and (min-width: 800px) and (max-width: 1200px) {
+    .main{
+    display: flex;
+    justify-content: space-between;
+    }
+    .image5,.image6,.image7{
+        display: none;
+    }
+}
